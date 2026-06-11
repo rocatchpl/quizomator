@@ -1,0 +1,40 @@
+[
+  {
+    "question": "Quizomator może uruchomić quiz z kilku baz JSON naraz.",
+    "answers": [
+      "Prawda",
+      "Fałsz"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Demo",
+    "explanation": "Na ekranie głównym można zaznaczyć kilka baz i wystartować quiz z ich połączenia."
+  },
+  {
+    "question": "Które pola są wymagane w podstawowym formacie pytania?",
+    "answers": [
+      "question",
+      "answers",
+      "correctAnswers",
+      "music"
+    ],
+    "correctAnswers": [
+      0,
+      1,
+      2
+    ],
+    "category": "Demo"
+  },
+  {
+    "question": "Bazy pytań w Quizomatorze są zapisywane lokalnie na urządzeniu.",
+    "answers": [
+      "Prawda",
+      "Fałsz"
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "category": "Demo"
+  }
+]
